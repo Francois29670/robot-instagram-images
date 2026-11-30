@@ -1,0 +1,46 @@
+{
+  "verif": {
+    "1": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "2": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "3": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "4": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "5": {
+      "etat": "corrigee",
+      "probleme": "",
+      "v": 3
+    },
+    "6": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "7": {
+      "etat": "refusee",
+      "probleme": "Texte anachronique sur le panneau et drapeaux modernes.",
+      "v": 3
+    }
+  },
+  "1": "A long grey concrete wall under bright floodlights at night in 1980s Berlin, a single folded sheet of paper drifting in the air in the foreground, vintage color film photograph from the 1980s, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "2": "A balding middle-aged official in a 1980s grey suit and large glasses seated at a long table with microphones at a crowded press conference, an aide handing him a folded note, vintage color film photograph from the 1980s, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "3": "Journalists in 1980s suits and sweaters raising their hands in a smoky press room, bulky television cameras on tripods, vintage color film photograph from the 1980s, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "4": "Close-up of a hesitant official in a 1980s grey suit and large glasses shuffling loose papers, microphones in front of him, vintage color film photograph from the 1980s, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "5": "A folded paper and a rubber stamp on a wooden desk in a dim East German government office at night, a desk lamp glowing, vintage color film photograph from the 1980s, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "6": "A huge crowd of people in 1980s winter coats and scarves walking toward a floodlit border checkpoint at night in East Berlin, small boxy cars in the street, vintage color film photograph from the 1980s, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "7": "A border guard in a grey 1980s East German uniform and peaked cap lifting a red and white barrier at a floodlit checkpoint at night as a joyful crowd pours through, vintage color film photograph from the 1980s, soft grain, realistic, documentary style, cinematic composition, vertical portrait format"
+}
