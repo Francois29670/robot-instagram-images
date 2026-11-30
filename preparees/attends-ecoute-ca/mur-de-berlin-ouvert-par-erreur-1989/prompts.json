@@ -31,8 +31,8 @@
       "v": 3
     },
     "7": {
-      "etat": "refusee",
-      "probleme": "Texte anachronique sur le panneau et drapeaux modernes.",
+      "etat": "ok",
+      "probleme": "",
       "v": 3
     }
   },
@@ -42,5 +42,5 @@
   "4": "Close-up of a hesitant official in a 1980s grey suit and large glasses shuffling loose papers, microphones in front of him, vintage color film photograph from the 1980s, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
   "5": "A folded paper and a rubber stamp on a wooden desk in a dim East German government office at night, a desk lamp glowing, vintage color film photograph from the 1980s, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
   "6": "A huge crowd of people in 1980s winter coats and scarves walking toward a floodlit border checkpoint at night in East Berlin, small boxy cars in the street, vintage color film photograph from the 1980s, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
-  "7": "A border guard in a grey 1980s East German uniform and peaked cap lifting a red and white barrier at a floodlit checkpoint at night as a joyful crowd pours through, vintage color film photograph from the 1980s, soft grain, realistic, documentary style, cinematic composition, vertical portrait format"
+  "7": "A border guard in a grey East German uniform and peaked cap lifting a plain striped barrier pole at night under floodlights, a joyful crowd in 1980s winter coats and scarves walking past, bare grey concrete walls, vintage color film photograph from the 1980s, soft grain, realistic, documentary style, cinematic composition, vertical portrait format"
 }
