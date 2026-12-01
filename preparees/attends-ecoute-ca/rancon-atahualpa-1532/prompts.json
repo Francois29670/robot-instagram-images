@@ -1,0 +1,46 @@
+{
+  "verif": {
+    "1": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "2": {
+      "etat": "corrigee",
+      "probleme": "",
+      "v": 3
+    },
+    "3": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "4": {
+      "etat": "corrigee",
+      "probleme": "",
+      "v": 3
+    },
+    "5": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "6": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "7": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    }
+  },
+  "1": "A stone room in an Inca palace piled high to shoulder height with gleaming golden vases, statues and jewelry, warm torchlight, old master painting, dramatic chiaroscuro lighting, rich colors, highly detailed, cinematic composition, vertical portrait format",
+  "2": "An Inca emperor in a colorful woven tunic and royal fringed headdress carried on a golden litter by attendants, facing a small group of 16th century Spanish soldiers in steel morion helmets, old master painting, dramatic chiaroscuro lighting, rich colors, highly detailed, cinematic composition, vertical portrait format",
+  "3": "An Inca emperor in a royal woven tunic standing in a bare stone room, raising his arm high toward the wall, Spanish conquistadors in morion helmets watching, old master painting, dramatic chiaroscuro lighting, rich colors, highly detailed, cinematic composition, vertical portrait format",
+  "4": "A long procession of Inca porters in woven tunics with llamas carrying golden vases and statues along a mountain road in the Andes, old master painting, dramatic chiaroscuro lighting, rich colors, highly detailed, cinematic composition, vertical portrait format",
+  "5": "Spanish smiths in 16th century leather aprons melting golden Inca statues in a glowing furnace, stacks of gold bars nearby, smoky room, old master painting, dramatic chiaroscuro lighting, rich colors, highly detailed, cinematic composition, vertical portrait format",
+  "6": "A somber 16th century plaza in the Andes at dusk under dark clouds, Spanish soldiers in morion helmets standing in silence holding torches, old master painting, dramatic chiaroscuro lighting, rich colors, highly detailed, cinematic composition, vertical portrait format",
+  "7": "A bare stone room of fine Inca masonry with a trapezoidal doorway in Cajamarca, lit by soft daylight, empty and quiet, old master painting, dramatic chiaroscuro lighting, rich colors, highly detailed, cinematic composition, vertical portrait format"
+}
