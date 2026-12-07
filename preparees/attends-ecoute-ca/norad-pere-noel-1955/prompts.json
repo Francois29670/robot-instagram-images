@@ -1,0 +1,40 @@
+{
+  "verif": {
+    "1": {
+      "etat": "corrigee",
+      "probleme": "",
+      "v": 3
+    },
+    "2": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "3": {
+      "etat": "corrigee",
+      "probleme": "",
+      "v": 3
+    },
+    "4": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "5": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "6": {
+      "etat": "corrigee",
+      "probleme": "",
+      "v": 3
+    }
+  },
+  "1": "A little boy in 1950s striped pajamas standing on tiptoe at a wall telephone in a cozy living room with a decorated Christmas tree, holding the black receiver to his ear, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "2": "A US Air Force colonel in a 1950s blue service uniform at a gray metal command desk, holding a red telephone receiver to his ear with a stunned expression, dim operations room behind him, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "3": "A snowy small American town street in 1955 at dusk, warm Christmas lights in shop windows, families in wool coats and hats carrying wrapped packages, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "4": "A stern 1950s Air Force officer frowning while listening to a red telephone receiver in a dark operations room lit by green radar screens, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "5": "Smiling 1950s Air Force airmen in uniform answering black telephones at long desks in an operations room decorated with a small Christmas tree, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "6": "A glowing green radar screen in a dark control room with one bright moving blip, silhouettes of operators in 1950s uniforms watching it with amused smiles, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format"
+}
