@@ -1,0 +1,34 @@
+{
+  "verif": {
+    "1": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "2": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "3": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "4": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "5": {
+      "etat": "corrigee",
+      "probleme": "",
+      "v": 3
+    }
+  },
+  "1": "Close-up of a shaggy dog's fur covered with round spiky burdock burrs, alpine meadow softly blurred in the background, no text, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "2": "Extreme macro close-up of a burdock burr showing many tiny hooked spines, scientific magnified look, soft light, no text, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "3": "Close-up of two strips of fabric fastener, one with tiny hooks and one with soft loops, on a 1950s workshop table with a sewing machine behind, no text, no labels, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "4": "Inside a cramped 1960s space capsule, a pen and small tools floating and stuck to fabric patches on the wall, astronaut glove visible, no text, no flags, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "5": "A child's sneakers with fabric hook-and-loop straps on a wooden floor next to a school backpack, warm morning light, no text, no logos, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format"
+}

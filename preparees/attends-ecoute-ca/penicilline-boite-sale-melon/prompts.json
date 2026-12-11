@@ -1,0 +1,34 @@
+{
+  "verif": {
+    "1": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "2": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "3": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "4": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "5": {
+      "etat": "refusee",
+      "probleme": "anachronismes: vêtements modernes, emballages modernes de gélules, flacon de médicament moderne",
+      "v": 3
+    }
+  },
+  "1": "A single round glass petri dish with a fuzzy mold colony on a cluttered 1920s laboratory bench next to an old microscope, window light, no text, no labels, black and white archival photograph from the 1930s and 1940s, film grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "2": "A middle-aged scientist in a 1920s three-piece suit and bow tie holding a small glass petri dish up to the window light in a cluttered laboratory, looking intrigued, no text, black and white archival photograph from the 1930s and 1940s, film grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "3": "Rows of dusty glass flasks and bottles on wooden shelves in a dim 1930s laboratory, a single flask with a pale mold layer in front, no text, no labels, black and white archival photograph from the 1930s and 1940s, film grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "4": "Close-up of a rotting cantaloupe melon covered with golden-green mold on a wooden 1940s market crate, market stall softly blurred in the background, no text, black and white archival photograph from the 1930s and 1940s, film grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "5": "A modern bathroom medicine cabinet with a few blister packs of capsules and a small brown medicine bottle, soft natural light, no text, no labels, no readable writing, black and white archival photograph from the 1930s and 1940s, film grain, realistic, documentary style, cinematic composition, vertical portrait format"
+}
