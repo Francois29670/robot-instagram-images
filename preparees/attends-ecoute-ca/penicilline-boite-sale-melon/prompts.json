@@ -21,8 +21,8 @@
       "v": 3
     },
     "5": {
-      "etat": "refusee",
-      "probleme": "Le meuble à pharmacie et les blisters sont anachroniques",
+      "etat": "ok",
+      "probleme": "",
       "v": 3
     }
   },
@@ -30,5 +30,5 @@
   "2": "A middle-aged scientist in a 1920s three-piece suit and bow tie holding a small glass petri dish up to the window light in a cluttered laboratory, looking intrigued, no text, black and white archival photograph from the 1930s and 1940s, film grain, realistic, documentary style, cinematic composition, vertical portrait format",
   "3": "Rows of dusty glass flasks and bottles on wooden shelves in a dim 1930s laboratory, a single flask with a pale mold layer in front, no text, no labels, black and white archival photograph from the 1930s and 1940s, film grain, realistic, documentary style, cinematic composition, vertical portrait format",
   "4": "Close-up of a rotting cantaloupe melon covered with golden-green mold on a wooden 1940s market crate, market stall softly blurred in the background, no text, black and white archival photograph from the 1930s and 1940s, film grain, realistic, documentary style, cinematic composition, vertical portrait format",
-  "5": "A modern bathroom medicine cabinet with a few blister packs of capsules and a small brown medicine bottle, soft natural light, no text, no labels, no readable writing, black and white archival photograph from the 1930s and 1940s, film grain, realistic, documentary style, cinematic composition, vertical portrait format"
+  "5": "Close-up of a hand holding a single white medicine capsule between thumb and index finger, softly blurred warm kitchen background, natural window light, black and white archival photograph from the 1930s and 1940s, film grain, realistic, documentary style, cinematic composition, vertical portrait format"
 }
