@@ -1,47 +1,41 @@
 {
-  "1": "Soldiers in 1914 British khaki uniforms with soft peaked caps and German grey uniforms with spiked Pickelhaube helmets shaking hands in a snowy field at dawn, frost, quiet mood, small decorated pine tree, black and white archival photograph from 1914, softly hand-colored, film grain, realistic, documentary style, cinematic composition, vertical portrait format",
-  "2": "Muddy 1914 trenches with wooden planks and sandbags under a cold gray winter sky, soldiers in 1914 wool greatcoats and soft peaked caps huddled together, black and white archival photograph from 1914, softly hand-colored, film grain, realistic, documentary style, cinematic composition, vertical portrait format",
-  "3": "Small Christmas trees with glowing candles placed along the top of a trench at night, soldiers singing softly, stars in the sky, black and white archival photograph from 1914, softly hand-colored, film grain, realistic, documentary style, cinematic composition, vertical portrait format",
-  "4": "A lone soldier in a 1914 wool greatcoat and soft peaked cap climbing out of a trench with empty raised hands, frosty field, faint morning light, black and white archival photograph from 1914, softly hand-colored, film grain, realistic, documentary style, cinematic composition, vertical portrait format",
-  "5": "Soldiers of both sides in 1914 wool uniforms with soft caps smiling and exchanging chocolate bars, tobacco tins and family photographs in a frosty field, black and white archival photograph from 1914, softly hand-colored, film grain, realistic, documentary style, cinematic composition, vertical portrait format",
-  "6": "A few soldiers in 1914 wool greatcoats and soft caps kicking a small round leather soccer ball across a frosty field, the ball small at their feet, smoke from distant chimneys, soft winter light, black and white archival photograph from 1914, softly hand-colored, film grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "1": "A lone soldier in a 1914 British wool greatcoat and soft peaked cap seen from behind, walking across a frosty moonlit field at night, empty hands, faint glow of candles in the far distance, black and white archival photograph from 1914, softly hand-colored, film grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "2": "Quiet frozen field at dusk seen from a 1914 trench with sandbags, a soldier in a 1914 British wool greatcoat and soft peaked cap looking out over the edge, grave face, winter mist, black and white archival photograph from 1914, softly hand-colored, film grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "3": "A soldier in a 1914 British wool greatcoat and soft peaked cap facing three German soldiers in long grey 1914 wool coats and soft round field caps in a moonlit frosty field, one of them offering a small glass, calm faces, black and white archival photograph from 1914, softly hand-colored, film grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "4": "Close view of a soldier in a 1914 British wool greatcoat and soft peaked cap climbing back into a candlelit trench with sandbags, comrades in soft peaked caps listening to him closely, black and white archival photograph from 1914, softly hand-colored, film grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "5": "British soldiers in 1914 khaki wool greatcoats and German soldiers in grey 1914 wool coats standing together bareheaded in a frosty field, caps in hand, solemn faces, simple wooden crosses, pale winter morning light, black and white archival photograph from 1914, softly hand-colored, film grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "6": "A lone soldier in a 1914 British wool greatcoat and soft peaked cap seen from far away, small figure walking toward a dark line of trenches in thick night fog, cold moonlight, black and white archival photograph from 1914, softly hand-colored, film grain, realistic, documentary style, cinematic composition, vertical portrait format",
   "7": "A single candle burning on a wooden post in a quiet snowy field at night, silhouettes of soldiers in the distance, peaceful mood, black and white archival photograph from 1914, softly hand-colored, film grain, realistic, documentary style, cinematic composition, vertical portrait format",
   "verif": {
     "1": {
       "etat": "ok",
       "probleme": "",
-      "v": 3,
-      "claude": "87798c89970d"
+      "v": 3
     },
     "2": {
-      "etat": "corrigee",
+      "etat": "ok",
       "probleme": "",
-      "v": 3,
-      "claude": "853fada62168"
+      "v": 3
     },
     "3": {
       "etat": "ok",
       "probleme": "",
-      "v": 3,
-      "claude": "a04951d9e92d"
+      "v": 3
     },
     "4": {
       "etat": "ok",
       "probleme": "",
-      "v": 3,
-      "claude": "ac6b6171b8ed"
+      "v": 3
     },
     "5": {
       "etat": "ok",
       "probleme": "",
-      "v": 3,
-      "claude": "94aae869f8d1"
+      "v": 3
     },
     "6": {
       "etat": "ok",
       "probleme": "",
-      "v": 3,
-      "claude": "8bf7cdd4609c"
+      "v": 3
     },
     "7": {
       "etat": "ok",
