@@ -31,8 +31,8 @@
       "v": 3
     },
     "7": {
-      "etat": "refusee",
-      "probleme": "L'image contient des anachronismes: la conception et la couleur des sièges semblent modernes, les ceintures de sécurité n'étaient pas obligatoires dans les voitures avant la fin des années 1960, et les appui-têtes n'étaient pas courants dans les voitures avant la fin des années 1960.",
+      "etat": "corrigee",
+      "probleme": "",
       "v": 3
     }
   },
@@ -42,5 +42,5 @@
   "4": "Front view of a smiling 1959 driver in a light shirt seated in a vintage car, one single grey belt running diagonally across the front of his chest from shoulder to hip, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
   "5": "1950s men in dark suits around a wooden boardroom table, one of them signing a single blank sheet of paper with a fountain pen, serious faces, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
   "6": "High view from a rooftop over a wide 1960s avenue full of small colorful vintage cars, sunny day, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
-  "7": "Close-up of a modern car seat with a dark seat belt strap clicked into its buckle beside the seat, soft morning daylight, full frame, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format"
+  "7": "A smiling young woman in a plain sweater driving a present-day car on a sunny morning, one dark seat belt running diagonally across her chest, both hands on the steering wheel, view from the passenger seat, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format"
 }
