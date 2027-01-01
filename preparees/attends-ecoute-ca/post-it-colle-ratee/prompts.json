@@ -1,0 +1,40 @@
+{
+  "verif": {
+    "1": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "2": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "3": {
+      "etat": "refusee",
+      "probleme": "Les lunettes semblent modernes et pourraient ne pas être exactes pour la période de 1968.",
+      "v": 3
+    },
+    "4": {
+      "etat": "ok",
+      "probleme": "",
+      "v": 3
+    },
+    "5": {
+      "etat": "refusee",
+      "probleme": "ordinateur portable anachronique et tasses à café modernes",
+      "v": 3
+    },
+    "6": {
+      "etat": "refusee",
+      "probleme": "le réfrigérateur semble trop moderne pour 1968",
+      "v": 3
+    }
+  },
+  "1": "A 1960s American chemist in a white lab coat and glasses holding up a small glass jar of milky white glue in a laboratory, plain shelves with glass flasks, close view, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "2": "A 1970s American chemist in a white lab coat showing a small glass jar to two doubtful colleagues in shirts and ties, plain office meeting room, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "3": "A 1970s American man with glasses singing in a church choir, holding a closed dark hymn book against his chest, other singers behind him, warm light from tall windows, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "4": "Close view of a thick old dark-covered closed book lying on a wooden church pew, several blank pale yellow paper strips sticking out from the top of its pages, soft light, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "5": "Close view of a plain grey cardboard folder on a 1970s wooden office desk, one small blank pale yellow square of paper stuck on its cover, a coffee cup beside it, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format",
+  "6": "A present-day kitchen, a white refrigerator door with a few small blank yellow square paper notes stuck on it, morning sunlight, nobody, vintage color film photograph, Kodachrome colors, soft grain, realistic, documentary style, cinematic composition, vertical portrait format"
+}
