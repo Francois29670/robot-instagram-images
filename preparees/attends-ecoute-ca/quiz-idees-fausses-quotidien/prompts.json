@@ -3,27 +3,32 @@
     "1": {
       "etat": "ok",
       "probleme": "",
-      "v": 3
+      "v": 3,
+      "claude": "7c5209e7e2a3"
     },
     "2": {
-      "etat": "corrigee",
-      "probleme": "",
-      "v": 3
+      "etat": "refusee",
+      "probleme": "lampe électrique anachronique",
+      "v": 3,
+      "refus_claude": 1
     },
     "3": {
       "etat": "ok",
       "probleme": "",
-      "v": 3
+      "v": 3,
+      "claude": "418a0b2e2b05"
     },
     "4": {
-      "etat": "corrigee",
+      "etat": "ok",
       "probleme": "",
-      "v": 3
+      "v": 3,
+      "refus_claude": 1
     },
     "5": {
       "etat": "ok",
       "probleme": "",
-      "v": 3
+      "v": 3,
+      "claude": "181fcb1050a4"
     }
   },
   "1": "A cozy Parisian café terrace table in the early morning, an empty white porcelain coffee cup on a saucer and a folded linen napkin, wicker chairs, soft golden light, warm cinematic photograph, soft golden light, realistic, highly detailed, vertical portrait format",
